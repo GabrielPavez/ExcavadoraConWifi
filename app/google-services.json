@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701385525532",
+    "project_id": "excavadoradb",
+    "storage_bucket": "excavadoradb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701385525532:android:00cf2e9913fe1672f0d2d9",
+        "android_client_info": {
+          "package_name": "com.devst.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFzQGz6CI5_gWfrFNMfV_qJq4dB8fhOYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

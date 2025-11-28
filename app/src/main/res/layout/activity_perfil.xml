@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/app_bg"
+    android:gravity="center_horizontal"
+    android:padding="32dp"
+    tools:context=".PerfilActivity">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@android:drawable/sym_def_app_icon"
+        android:layout_marginTop="48dp"
+        app:tint="@color/brand_primary" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Perfil de Usuario"
+        android:textSize="28sp"
+        android:textColor="@color/text_main"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"/>
+
+    <TextView
+        android:id="@+id/tvEmailPerfil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="estudiante@st.cl"
+        android:textSize="20sp"
+        android:textColor="@color/text_dim"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etCurrentPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Contraseña Actual"
+        android:inputType="textPassword"
+        android:textColor="@color/text_main"
+        android:textColorHint="@color/text_dim"
+        android:background="@drawable/bg_edittext_modern"
+        android:padding="16dp"
+        android:layout_marginTop="32dp" />
+
+    <EditText
+        android:id="@+id/etNewPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nueva Contraseña (mín. 6 caracteres)"
+        android:inputType="textPassword"
+        android:textColor="@color/text_main"
+        android:textColorHint="@color/text_dim"
+        android:background="@drawable/bg_edittext_modern"
+        android:padding="16dp"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnChangePassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:backgroundTint="@color/tile_green"
+        android:text="Cambiar Contraseña"
+        android:textColor="@color/on_primary"
+        android:textSize="16sp"/>
+
+    <Button
+        android:id="@+id/btnEliminarCuenta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:backgroundTint="@color/tile_pink_dark"
+        android:text="Eliminar Cuenta"
+        android:textColor="@color/on_primary"
+        android:textSize="16sp"/>
+
+    <Button
+        android:id="@+id/btnVolverPerfil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:backgroundTint="@color/brand_primary"
+        android:text="Volver"
+        android:textColor="@color/on_primary"
+        android:textSize="18sp"/>
+
+</LinearLayout>
